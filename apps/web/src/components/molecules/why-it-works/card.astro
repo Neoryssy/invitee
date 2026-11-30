@@ -1,0 +1,18 @@
+---
+import type { Icon as IconType } from "@lucide/astro"
+
+interface Props {
+  icon: typeof IconType
+  cardTitle: string
+  cardText: string,
+  class?: string
+}
+
+const { icon: Icon, cardText, cardTitle, class: className } = Astro.props
+---
+
+<div class:list={className} class="rounded-4xl border p-8  group duration-150 hover:-translate-y-1 hover:shadow-[0_24px_60px_-30px_rgb(138_46_28/0.45)]">
+  <Icon class="size-7 group-hover:scale-110 duration-150" />
+  <h3 class="font-semibold text-2xl font-heading mt-6">{cardTitle}</h3>
+  <p class="mt-3">{cardText}</p>
+</div>

@@ -6,10 +6,10 @@ type Props = {
 
 export default function CardFooter({ signature }: Props) {
   return (
-    <div>
+    <div className="mt-6">
       <ActionButtons />
 
-      <p className="text-right font-heading text-base italic">
+      <p className="mt-7 text-right font-heading text-base italic">
         С теплом, {signature}
       </p>
     </div>

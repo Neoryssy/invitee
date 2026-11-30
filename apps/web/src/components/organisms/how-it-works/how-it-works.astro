@@ -1,0 +1,52 @@
+---
+import SectionHeader from "@/components/molecules/section-header.astro"
+import StepCard from "@/components/molecules/how-it-works/step-card.astro"
+
+import headingImg from "./heading.jpg"
+---
+
+<section id="how" class="bg-blush">
+  <div class="max-w-7xl px-5 sm:px-8 py-15 mx-auto grid lg:grid-cols-[0.8fr_1.2fr] gap-10">
+    <SectionHeader
+      eyebrow="Как это работает"
+      title="Пять шагов до «да»"
+      text="Вы заполняете короткие формы и сразу видите, как будет выглядеть
+        приглашение. В конце получаете две ссылки: одну — для второй половинки,
+        другую — секретную, для себя."
+      imageSrc={headingImg.src}
+    />
+
+    <div class="grid gap-4">
+      <StepCard
+        number="01"
+        text="Кому и от кого"
+        title="Имена"
+        class="even:ml-2"
+      />
+      <StepCard
+        number="02"
+        text="Кафе, кино, прогулка..."
+        title="Формат"
+        class="even:ml-10"
+      />
+      <StepCard
+        number="03"
+        text="Дата, время и место"
+        title="Когда и где"
+        class="even:ml-10"
+      />
+      <StepCard
+        number="04"
+        text="Личное послание"
+        title="Слова"
+        class="even:ml-10"
+      />
+      <StepCard
+        number="05"
+        text="Цвет и настроение"
+        title="Стиль"
+        class="even:ml-10"
+      />
+    </div>
+  </div>
+</section>

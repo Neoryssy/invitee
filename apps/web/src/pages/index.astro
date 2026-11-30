@@ -1,6 +1,10 @@
 ---
+import Footer from "@/components/organisms/footer/footer.astro";
 import Header from "@/components/organisms/header"
-import Section from "@/components/organisms/section"
+import Hero from "@/components/organisms/hero/hero.astro"
+import HowItworks from "@/components/organisms/how-it-works/how-it-works.astro";
+import WhyItWorks from "@/components/organisms/why-it-works/why-it-works.astro"
+
 import "@workspace/ui/globals.css"
 ---
 
@@ -12,8 +16,12 @@ import "@workspace/ui/globals.css"
     <title>Astro App</title>
   </head>
   <body>
-    <div>
-      <Section />
+    <div class="bg-hero-glow bg-[#fff9f5]">
+      <Header />
+      <Hero class="pt-10 pb-20" />
     </div>
+    <WhyItWorks />
+    <HowItworks />
+    <Footer />
   </body>
 </html>
