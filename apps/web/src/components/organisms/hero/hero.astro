@@ -1,6 +1,8 @@
 ---
 import HeroIntro from "@/components/molecules/hero/hero-intro"
+
 import HeroTemplate from "@/components/organisms/hero/template"
+import HeroPhone from "./phone/hero-phone.astro";
 
 const { class: className } = Astro.props
 ---
@@ -8,6 +10,7 @@ const { class: className } = Astro.props
 <section class:list={className}>
   <div class="mx-auto grid max-w-7xl items-center gap-14 px-5 sm:px-8 lg:grid-cols-[1.1fr_0.9fr]">
     <HeroIntro />
-    <HeroTemplate />
+    <!-- <HeroTemplate /> -->
+    <HeroPhone />
   </div>
 </section>

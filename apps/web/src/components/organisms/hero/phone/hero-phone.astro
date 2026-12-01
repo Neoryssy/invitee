@@ -1,0 +1,11 @@
+---
+import HeroPhone from "@/components/molecules/hero/hero-phone/hero-phone"
+import phoneLogo from "./s9.webp"
+import { getImage } from "astro:assets"
+
+const optimized = await getImage({ src: phoneLogo })
+---
+
+<div>
+  <HeroPhone client:load image={{ src: optimized.src, alt: "Phone logo" }} />
+</div>

@@ -10,7 +10,7 @@ export default defineConfig({
   vite: {
     plugins: [
       tailwindcss(),
-      motionStudio({ serverUrl: "http://localhost:4321" }),
+      motionStudio({ serverUrl: "http://localhost:5200" }),
     ],
   },
   integrations: [react({ compiler: true })],
