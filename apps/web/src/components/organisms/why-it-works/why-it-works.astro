@@ -1,8 +1,7 @@
 ---
-import Eyebrow from "@/components/atoms/eyebrow.astro"
-import Heading from "@/components/atoms/heading.astro"
-import SectionHeader from "@/components/molecules/section-header.astro"
-import Card from "@/components/molecules/why-it-works/card.astro"
+import SectionHeader from "@/components/molecules/section-header"
+import WhyItWorksCard from "@/components/molecules/why-it-works/card"
+import {} from "@lucide/astro"
 import {
   Eye,
   Link2,
@@ -10,7 +9,7 @@ import {
   Palette,
   ShieldOff,
   Timer,
-} from "@lucide/astro"
+} from "lucide-react"
 ---
 
 <section class="py-15 px-5 sm:px-8 w-full max-w-7xl bg-[#fff9f5] mx-auto">
@@ -20,40 +19,41 @@ import {
   />
 
   <div class="grid gap-5 mt-10 md:grid-cols-3">
-    <Card
+    <WhyItWorksCard
       icon={Timer}
       cardText="Пять коротких шагов — и красивое приглашение уже ждёт отправки. Без дизайнеров и сложных редакторов."
       cardTitle="Готово за 2 минуты"
-      class="md:col-span-2"
+      className="md:col-span-2 opacity-0 intersection:animate-fade-up"
     />
-    <Card
+    <WhyItWorksCard
       icon={MousePointerClick}
       cardText="Отказаться почти невозможно — кнопка ускользает от курсора. Улыбка гарантирована."
       cardTitle="Кнопка «Нет» убегает"
-      class="bg-warm-romance text-white"
+      className="bg-warm-romance text-white opacity-0 intersection:animate-fade-up"
     />
-    <Card
+    <WhyItWorksCard
       icon={Palette}
       cardText="От нежного персика до звёздной ночи — подберите стиль под настроение."
       cardTitle="Пять атмосфер"
-      class="bg-blush"
+      className="bg-blush opacity-0 intersection:animate-fade-up"
     />
-    <Card
+    <WhyItWorksCard
       icon={Eye}
       cardText="Секретная ссылка покажет, принято ли приглашение и сколько раз пытались нажать «Нет»."
       cardTitle="Вы узнаете ответ первым"
-      class="md:col-span-2"
+      className="md:col-span-2 opacity-0 intersection:animate-fade-up"
     />
-    <Card
+    <WhyItWorksCard
       icon={Link2}
       cardText="Отправьте её в любом мессенджере — ничего не нужно устанавливать."
       cardTitle="Одна ссылка"
+      className="opacity-0 intersection:animate-fade-up"
     />
-    <Card
+    <WhyItWorksCard
       icon={ShieldOff}
       cardText="Никаких аккаунтов и паролей. Только вы, ваши слова и тот самый человек."
       cardTitle="Без регистрации"
-      class="bg-cocoa text-white"
+      className="bg-cocoa text-white opacity-0 intersection:animate-fade-up"
     />
   </div>
 </section>

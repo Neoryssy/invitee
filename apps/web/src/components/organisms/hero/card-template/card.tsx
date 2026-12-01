@@ -1,8 +1,8 @@
-import { Heart } from "lucide-react";
-import CardHeader from "./card-header";
-import MessageBox from "@/components/molecules/card-template/message-box";
-import EventDetailsList from "./event-details-list";
-import CardFooter from "./card-footer";
+import { Heart } from "lucide-react"
+import CardHeader from "./card-header"
+import MessageBox from "@/components/molecules/hero/hero-template/message-box"
+import EventDetailsList from "./event-details-list"
+import CardFooter from "./card-footer"
 
 export default function InvitationCard() {
   return (

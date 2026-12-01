@@ -1,10 +1,10 @@
 ---
-import StartButton from "@/components/molecules/start-button.astro"
+import StartButton from "@/components/atoms/start-button"
 ---
 
 <footer class="relative bg-cocoa py-20 overflow-hidden">
   <div class="absolute bg-warm-romance -top-32 -right-32 size-112 rounded-full opacity-30 blur-3xl"></div>
-  <div class="mx-auto max-w-7xl px-5 sm:px-8 grid gap-10 place-items-start">
+  <div class="mx-auto max-w-7xl px-5 sm:px-8 grid gap-10 place-items-start opacity-0 intersection:animate-fade-up">
     <h2 class="font-heading text-4xl font-semibold tracking-[-0.015em] sm:text-6xl max-w-3xl">
       <span class="text-white">Первый шаг - самый важный. </span>
       <span class="text-[#FFB3A2] italic">Сделайте его сегодня.</span>

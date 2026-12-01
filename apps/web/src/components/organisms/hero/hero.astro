@@ -1,81 +1,13 @@
 ---
-import Backdrop from "@/components/molecules/card-template/backdrop/backdrop.astro";
-import { ArrowRight, Heart, Sparkles } from "@lucide/astro"
-import { Badge } from "@workspace/ui/components/badge"
-import InvitationCard from "./card-template/card";
-import StartButton from "@/components/molecules/start-button.astro";
+import HeroIntro from "@/components/molecules/hero/hero-intro"
+import HeroTemplate from "@/components/organisms/hero/template"
 
 const { class: className } = Astro.props
 ---
 
 <section class:list={className}>
   <div class="mx-auto grid max-w-7xl items-center gap-14 px-5 sm:px-8 lg:grid-cols-[1.1fr_0.9fr]">
-    <div class="grid gap-6">
-      <Badge
-        variant="secondary"
-        className="h-fit gap-2 bg-coral/25 px-4 py-1.5 font-bold text-dark-orange"
-      >
-        <Sparkles class="size-3.5" />
-        <span class="text-xs font-bold tracking-widest uppercase">
-          Приглашения на свидание
-        </span>
-      </Badge>
-
-      <h1 class="font-heading text-5xl leading-[1.05] font-semibold tracking-tight sm:text-6xl lg:text-7xl">
-        Пригласите на свидание{" "}
-        <span class="bg-linear-120 from-coral via-light-salmon to-light-coral bg-clip-text text-transparent italic">
-          красиво
-        </span>
-      </h1>
-
-      <p class="max-w-xl text-lg leading-relaxed text-muted-foreground">
-        Создайте личное приглашение с датой, местом и тёплыми словами — и
-        отправьте его одной ссылкой. А чтобы ответ точно был «да», кнопка «нет»
-        будет убегать.
-      </p>
-
-      <div class="flex flex-wrap items-center gap-4">
-        <StartButton text="Создать приглашение" />
-
-        <a
-          href="#how"
-          class="text-sm font-semibold text-[#D94E34] underline-offset-4 hover:underline"
-        >
-          Как это работает
-        </a>
-      </div>
-
-      <div class="flex items-center gap-3 text-sm text-muted-foreground">
-        <div class="flex -space-x-2">
-          <span class="grid size-8 place-items-center rounded-full border-2 border-background bg-coral">
-            <Heart
-              fill="currentColor"
-              stroke-width={0}
-              class="size-3.5 text-white"
-            />
-          </span>
-          <span class="grid size-8 place-items-center rounded-full border-2 border-background bg-light-salmon">
-            <Heart
-              fill="currentColor"
-              stroke-width={0}
-              class="size-3.5 text-white"
-            />
-          </span>
-          <span class="grid size-8 place-items-center rounded-full border-2 border-background bg-light-coral">
-            <Heart
-              fill="currentColor"
-              stroke-width={0}
-              class="size-3.5 text-white"
-            />
-          </span>
-        </div>
-        Бесплатно, без регистрации, за пару минут
-      </div>
-    </div>
-
-    <div class="relative mx-auto max-w-md">
-      <Backdrop />
-      <InvitationCard />
-    </div>
+    <HeroIntro />
+    <HeroTemplate />
   </div>
 </section>

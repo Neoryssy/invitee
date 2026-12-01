@@ -178,3 +178,76 @@
     cursor: pointer;
   }
 }
+
+@property --anim-delay {
+  syntax: "<time>";
+  inherits: false;
+  initial-value: 0ms;
+}
+@property --anim-duration {
+  syntax: "<time>";
+  inherits: false;
+  initial-value: 700ms;
+}
+
+@theme inline {
+  --animate-fade-in: fade-in var(--anim-duration) ease-out var(--anim-delay)
+    both;
+  --animate-fade-up: fade-up var(--anim-duration) ease-out var(--anim-delay)
+    both;
+  --animate-fade-left: fade-left var(--anim-duration) ease-out var(--anim-delay)
+    both;
+  --animate-zoom-in: zoom-in var(--anim-duration) ease-out var(--anim-delay)
+    both;
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(2rem);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @keyframes fade-left {
+    from {
+      opacity: 0;
+      transform: translateX(2rem);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+  @keyframes zoom-in {
+    from {
+      opacity: 0;
+      transform: scale(0.9);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+}
+
+@custom-variant intersection {
+  &[data-visible] {
+    @slot;
+  }
+
+  @media (scripting: none) {
+    & {
+      @slot;
+    }
+  }
+}

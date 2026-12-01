@@ -1,4 +1,4 @@
-import DetailItem from "@/components/molecules/card-template/detail-item"
+import DetailItem from "@/components/molecules/hero/hero-template/detail-item"
 import { CalendarHeart, Clock, MapPin } from "lucide-react"
 
 type Props = {

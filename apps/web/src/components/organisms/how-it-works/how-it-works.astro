@@ -1,8 +1,10 @@
 ---
-import SectionHeader from "@/components/molecules/section-header.astro"
-import StepCard from "@/components/molecules/how-it-works/step-card.astro"
+import SectionHeader from "@/components/molecules/section-header"
+import StepCard from "@/components/molecules/how-it-works/step-card"
+import { getImage } from "astro:assets"
+import heading from "./heading.jpg"
 
-import headingImg from "./heading.jpg"
+const optimized = await getImage({ src: heading, format: "webp" })
 ---
 
 <section id="how" class="bg-blush">
@@ -13,7 +15,7 @@ import headingImg from "./heading.jpg"
       text="Вы заполняете короткие формы и сразу видите, как будет выглядеть
         приглашение. В конце получаете две ссылки: одну — для второй половинки,
         другую — секретную, для себя."
-      imageSrc={headingImg.src}
+      image={{ src: optimized.src, alt: "Heading" }}
     />
 
     <div class="grid gap-4">
@@ -21,31 +23,31 @@ import headingImg from "./heading.jpg"
         number="01"
         text="Кому и от кого"
         title="Имена"
-        class="even:ml-2"
+        className="even:ml-2"
       />
       <StepCard
         number="02"
         text="Кафе, кино, прогулка..."
         title="Формат"
-        class="even:ml-10"
+        className="even:ml-10"
       />
       <StepCard
         number="03"
         text="Дата, время и место"
         title="Когда и где"
-        class="even:ml-10"
+        className="even:ml-10"
       />
       <StepCard
         number="04"
         text="Личное послание"
         title="Слова"
-        class="even:ml-10"
+        className="even:ml-10"
       />
       <StepCard
         number="05"
         text="Цвет и настроение"
         title="Стиль"
-        class="even:ml-10"
+        className="even:ml-10"
       />
     </div>
   </div>

@@ -1,5 +1,5 @@
-import ActivityBadge from "@/components/molecules/card-template/activity-badge"
-import GreetingBlock from "@/components/molecules/card-template/greeting-block"
+import ActivityBadge from "@/components/molecules/hero/hero-template/activity-badge"
+import GreetingBlock from "@/components/molecules/hero/hero-template/greeting-block"
 
 type Props = {
   activity: string
